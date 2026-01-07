@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - NEXT Planner</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        /* --- Styles specific to the About Page --- */
+        
+        /* Ensures the background matches your request */
+        body {
+            background-color: #e3f2fd; /* Soft light blue */
+        }
+
+        /* Container for the text to make it readable on the blue background */
+        .content-container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 40px;
+            background: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        /* Styles for the Trademark Boxes */
+        .brand-box {
+            border: 1px solid #eee;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            background-color: #fafafa;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        /* The "N" Logo Circle */
+        .logo-circle {
+            width: 60px; height: 60px;
+            background: linear-gradient(to right, #f17ada 0%, #abe1f5 100%);
+            border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            color: white; font-weight: bold; font-size: 2rem;
+            flex-shrink: 0;
+        }
+
+        /* The Color Swatch */
+        .color-swatch {
+            width: 120px; height: 50px;
+            background: linear-gradient(to right, #f17ada 0%, #abe1f5 100%);
+            border-radius: 5px;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+<body>
+
+   <nav class="navbar">
+    <div class="navbar__container">
+        <a href="index.html" id="navbar__logo">NEXT</a>
+        <ul class="navbar__menu">
+            <li class="navbar__item"><a href="index.html" class="navbar__links">Home</a></li>
+            <li class="navbar__item"><a href="about.html" class="navbar__links">About Us</a></li>
+            <li class="navbar__item"><a href="license.html" class="navbar__links">License</a></li>
+            <li class="navbar__item"><a href="contact.html" class="navbar__links">Contact</a></li>
+        </ul>
+    </div>
+   </nav>
+
+   <div class="content-container">
+       
+       <h1 style="font-size: 2.5rem; color: #1565c0; margin-bottom: 20px;">About NEXT Planner</h1>
+       
+       <img src="images/simple.png" 
+            alt="illustration of people working on devices and connecting" 
+            style="width: 100%; border-radius: 15px; margin-bottom: 30px;">
+
+       <p style="font-size: 1.1rem; line-height: 1.8; color: #555;">
+           Hi there! If you are reading this, you are probably like me—spending most of your days in the library. 
+           With all the workload, you and your group mates struggle to pinpoint when everyone has time to work together. 
+           You probably have twenty tabs open: one for email, one for note-taking, one to-do list, and on, and on...
+       </p>
+       <p style="font-size: 1.1rem; line-height: 1.8; color: #555;">
+           That chaos is exactly what inspired the NEXT Planner. We wanted to create one place that lets students do everything 
+           from coordinating with friends to taking notes.
+       </p>
+       <p style="font-size: 1.1rem; line-height: 1.8; color: #555;">
+           <strong>Founded in 2026 in Vienna, NEXT StartUp GmbH is dedicated to revolutionizing student organization.</strong>
+       </p>
+
+       <hr style="margin: 40px 0; border: 0; border-top: 1px solid #eee;">
+
+       <h2 style="color: #6200ea; margin-bottom: 20px;">Our Registered Trademarks</h2>
+       <p style="margin-bottom: 20px;">To protect our brand identity, we use three distinct trademark forms:</p>
+
+       <div class="brand-box">
+           <div>
+               <h3 style="margin: 0; color: #333;">1. Wortmarke (Word Mark)</h3>
+               <h1 style="margin: 5px 0; font-size: 1.8rem;">NEXT Planner™</h1>
+               <small style="color: #777;">Registered Text.</small>
+           </div>
+       </div>
+
+       <div class="brand-box">
+           <div class="logo-circle">N</div>
+           <div>
+               <h3 style="margin: 0; color: #333;">2. Bildmarke (Figurative Mark)</h3>
+               <p style="margin: 5px 0;">The "Gradient N" Symbol.</p>
+           </div>
+       </div>
+
+       <div class="brand-box">
+           <div class="color-swatch"></div>
+           <div>
+               <h3 style="margin: 0; color: #333;">3. Farbmarke (Color Mark)</h3>
+               <p style="margin: 5px 0;">Candy Pink to Pastel Blue.</p>
+           </div>
+       </div>
+
+       <h2 style="color: #6200ea; margin-top: 40px; margin-bottom: 20px;">Nizza Classification</h2>
+       <p>Our trademarks are registered under the following international classes:</p>
+       <ul style="line-height: 1.8; margin-left: 20px; color: #555;">
+           <li><strong>Class 9:</strong> Software & Mobile Applications.</li>
+           <li><strong>Class 35:</strong> Retail & Sales of Software.</li>
+           <li><strong>Class 42:</strong> Cloud Services (SaaS).</li>
+       </ul>
+
+   </div>
+
+   <footer style="background: #0d47a1; color: white; padding: 40px; text-align: center; margin-top: 50px;">
+       <p>
+           <a href="impressum.html" style="color: white; text-decoration: none; margin: 0 10px;">Impressum</a> | 
+           <a href="privacy.html" style="color: white; text-decoration: none; margin: 0 10px;">Privacy Policy</a> | 
+           <a href="accessibility.html" style="color: white; text-decoration: none; margin: 0 10px;">Accessibility</a>
+       </p>
+   </footer>
+
+</body>
+</html>

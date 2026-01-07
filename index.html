@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXT Planner - Organize Your Life</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+   <nav class="navbar">
+    <div class="navbar__container">
+        <a href="index.html" id="navbar__logo">NEXT</a>
+        <ul class="navbar__menu">
+            <li class="navbar__item"><a href="index.html" class="navbar__links">Home</a></li>
+            <li class="navbar__item"><a href="about.html" class="navbar__links">About Us</a></li>
+            <li class="navbar__item"><a href="license.html" class="navbar__links">License</a></li>
+            <li class="navbar__item"><a href="contact.html" class="navbar__links">Contact</a></li>
+        </ul>
+    </div>
+   </nav>
+
+   <div style="text-align: center; padding: 80px 20px;">
+       <h1 style="font-size: 3rem; color: #1565c0; margin-bottom: 20px;">Organize Your Student Life</h1>
+       <p style="font-size: 1.2rem; color: #555; margin-bottom: 30px;">The all-in-one planner for schedules, notes, and group projects.</p>
+       
+       <button onclick="playSound()">Try for Free</button>
+       
+       <br>
+       <img src= "images/girls.png"
+            alt="Cute illustration of students working on devices and connecting" 
+            style="width: 100%; max-width: 900px; border-radius: 15px; margin-top: 40px; box-shadow: 0 10px 30px rgba(0,0,0,0.15);">
+   </div>
+
+   <div class="feature-section">
+       
+       <div class="feature-row">
+           <div class="feature-text">
+               <h2 style="color: #6200ea; font-size: 2rem; margin-bottom: 15px;">Smart To-Do Lists</h2>
+               <p style="font-size: 1.1rem; line-height: 1.6;">
+                   Never miss an assignment again. Create checklists for every subject. 
+                   As you tick things off, feel your progress grow.
+               </p>
+           </div>
+           <div class="feature-media">
+               <video width="100%" autoplay loop muted playsinline aria-label="Video demonstration of a user checking off items on a digital to-do list" style="border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.2);">
+                   <source src="images/todo.mp4" type="video/mp4">
+               </video>
+           </div>
+       </div>
+
+       <div class="feature-row reverse">
+           <div class="feature-text">
+               <h2 style="color: #6200ea; font-size: 2rem; margin-bottom: 15px;">Live Team Schedules</h2>
+               <p style="font-size: 1.1rem; line-height: 1.6;">
+                   Coordinate group work instantly. See exactly when your classmates are free.
+                   Example: <strong>Maria is at the library</strong>.
+               </p>
+           </div>
+           <div class="feature-media">
+                <img src="images/calendar.jpg" alt="Student Calendar showing team schedules" 
+                     style="width: 100%; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.2);">
+           </div>
+       </div>
+
+       <div class="feature-row">
+           <div class="feature-text">
+               <h2 style="color: #6200ea; font-size: 2rem; margin-bottom: 15px;">Handwritten Notes</h2>
+               <p style="font-size: 1.1rem; line-height: 1.6;">
+                   Use your smart Pencil or tablet to write directly in the app.
+                   Scribble lecture notes, create notebooks and keep everything organized in one place.
+               </p>
+           </div>
+           <div class="feature-media">
+                <video width="100%" autoplay loop muted playsinline aria-label="Video showing a writing handwritten notes on a tablet screen" style="border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.2);">
+                    <source src="images/notess.mp4" type="video/mp4">
+                </video>
+           </div>
+       </div>
+
+   </div>
+
+   <footer style="background: #0d47a1; color: white; padding: 40px; text-align: center; margin-top: 50px;">
+       <p>
+           <a href="impressum.html" style="color: white; text-decoration: none; margin: 0 10px;">Impressum</a> | 
+           <a href="privacy.html" style="color: white; text-decoration: none; margin: 0 10px;">Privacy Policy</a> | 
+           <a href="accessibility.html" style="color: white; text-decoration: none; margin: 0 10px;">Accessibility</a>
+       </p>
+   </footer>
+
+   <audio id="clickSound" src="https://www.soundjay.com/buttons/sounds/button-09.mp3"></audio>
+
+   <script>
+       function playSound() {
+           var audio = document.getElementById("clickSound");
+           audio.play();
+       }
+   </script>
+
+</body>
+</html>
